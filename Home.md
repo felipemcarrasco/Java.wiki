@@ -118,3 +118,6 @@ short	static	strictfp	super
 switch	synchronized	this	throw
 throws	transient	try	void
 volatile	while	 	 
+
+
+Credits: https://www.geeksforgeeks.org/java-basic-syntax/
